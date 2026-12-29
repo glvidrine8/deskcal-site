@@ -3,7 +3,17 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="description" content="DeskCal - Desktop Calendar &amp; Tasks: a translucent glass Windows desktop calendar and tasks widget with two-way Google Calendar and Google Tasks sync." />
+  <meta name="description" content="DeskCal - Desktop Calendar &amp; Tasks: a translucent glass Windows desktop calendar and tasks widget pinned beneath your open windows with two-way Google Calendar and Google Tasks sync." />
+  <meta property="og:title" content="DeskCal — Desktop Calendar &amp; Tasks for Windows" />
+  <meta property="og:description" content="Translucent glass desktop calendar &amp; tasks widget pinned beneath open windows, with two-way Google Calendar &amp; Tasks sync. $2.99 one-time with free trial." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://deskcal.app/" />
+  <meta property="og:image" content="https://deskcal.app/screenshots/month-view.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="DeskCal — Desktop Calendar &amp; Tasks for Windows" />
+  <meta name="twitter:description" content="Your Google Calendar &amp; Tasks, pinned cleanly to your Windows desktop in translucent glass." />
+  <meta name="twitter:image" content="https://deskcal.app/screenshots/month-view.jpg" />
+  <link rel="icon" type="image/png" href="favicon.png" />
   <title>DeskCal — Translucent Glass Desktop Calendar &amp; Tasks for Windows</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
@@ -15,45 +25,171 @@
         <span>DeskCal</span>
       </a>
       <nav>
+        <a href="#preview">Preview</a>
+        <a href="#features">Features</a>
         <a href="privacy.html">Privacy</a>
         <a href="terms.html">Terms</a>
+        <a class="nav-cta" href="https://apps.microsoft.com/detail/9NPF56DQ78XB" target="_blank" rel="noopener noreferrer">Microsoft Store</a>
       </nav>
     </header>
 
     <main>
-      <h1>Your Google Calendar &amp; Tasks, pinned cleanly to your desktop.</h1>
-      <p class="hero-sub">
-        DeskCal is a lightweight Windows desktop widget that sits quietly beneath your open windows in frosted or clear translucent glass—with fast, two-way sync to Google Calendar and Google Tasks.
-      </p>
+      <section class="hero">
+        <div class="eyebrow">
+          <span class="eyebrow-dot" aria-hidden="true"></span>
+          <span>Now available on Windows 10 &amp; 11</span>
+        </div>
+        <h1>Your Google Calendar &amp; Tasks, pinned cleanly to your desktop.</h1>
+        <p class="hero-sub">
+          <strong>DeskCal - Desktop Calendar &amp; Tasks</strong> sits quietly beneath your open windows in clear or frosted glass—with fast, two-way sync to Google Calendar and Google Tasks.
+        </p>
 
-      <div class="cta-row">
-        <a class="btn" href="https://apps.microsoft.com/detail/9NPF56DQ78XB" target="_blank" rel="noopener noreferrer">Get DeskCal on Microsoft Store</a>
-        <span class="price-note">$2.99 one-time &middot; Free trial available &middot; No subscription</span>
-      </div>
-
-      <section class="grid" aria-label="Features">
-        <div class="card">
-          <h3>Always on your desktop</h3>
-          <p>Pinned below open windows, hidden from Alt+Tab and the taskbar, and stays visible across Win + D with a clean tray icon.</p>
-        </div>
-        <div class="card">
-          <h3>Two-way Google sync</h3>
-          <p>Create, edit, check off, and delete events and tasks directly from your desktop. Changes sync automatically with Google every minute.</p>
-        </div>
-        <div class="card">
-          <h3>Customizable glass UI</h3>
-          <p>Switch between Month, Week, and Agenda views, toggle the tasks sidebar, choose Clear or Frosted Glass, adjust opacity (5%–95%), and pick your accent color.</p>
-        </div>
-        <div class="card">
-          <h3>Local-first &amp; private</h3>
-          <p>Zero backend servers, zero tracking, zero ads. Your OAuth tokens are encrypted locally on your PC using Windows DPAPI.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://apps.microsoft.com/detail/9NPF56DQ78XB" target="_blank" rel="noopener noreferrer">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+              <rect x="1" y="1" width="6.5" height="6.5" rx="0.6" />
+              <rect x="8.5" y="1" width="6.5" height="6.5" rx="0.6" />
+              <rect x="1" y="8.5" width="6.5" height="6.5" rx="0.6" />
+              <rect x="8.5" y="8.5" width="6.5" height="6.5" rx="0.6" />
+            </svg>
+            <span>Get DeskCal on Microsoft Store</span>
+          </a>
+          <span class="price-note">$2.99 one-time &middot; 7-day free trial &middot; No subscription</span>
         </div>
       </section>
 
-      <section id="store" style="margin-top: 38px;">
-        <h2>System Requirements</h2>
-        <p>Windows 10 (version 2004 / build 19041 or later) or Windows 11, 64-bit. A Google account is optional—DeskCal also works fully offline with local SQLite storage.</p>
-        <p style="margin-top: 12px;">Questions or feedback about <strong>DeskCal - Desktop Calendar &amp; Tasks</strong>? Email <a style="color:#4c8bf5;" href="mailto:support@deskcal.app">support@deskcal.app</a>.</p>
+      <section id="preview" class="showcase" aria-label="App screenshots">
+        <div class="showcase-controls">
+          <div class="view-tabs" role="tablist" aria-label="Preview views">
+            <button class="view-tab active" type="button" role="tab" aria-selected="true"
+                    data-src="screenshots/month-view.jpg"
+                    data-alt="DeskCal Month View with translucent glass over desktop wallpaper and Today tasks sidebar"
+                    data-title="Month View"
+                    data-desc="Full 6-week overview with color-coded events and your Today schedule + Google Tasks side by side.">Month</button>
+            <button class="view-tab" type="button" role="tab" aria-selected="false"
+                    data-src="screenshots/week-view.jpg"
+                    data-alt="DeskCal Week View timeline showing overlapping side-by-side events and all-day strip"
+                    data-title="Week Timeline"
+                    data-desc="24-hour schedule with crisp side-by-side overlap layout, all-day strip, and live current-time line.">Week</button>
+            <button class="view-tab" type="button" role="tab" aria-selected="false"
+                    data-src="screenshots/agenda-view.jpg"
+                    data-alt="DeskCal Agenda View listing upcoming calendar events chronologically"
+                    data-title="Agenda View"
+                    data-desc="Clean chronological list of upcoming days with time ranges, locations, and one-click event editing.">Agenda</button>
+            <button class="view-tab" type="button" role="tab" aria-selected="false"
+                    data-src="screenshots/settings-glass.jpg"
+                    data-alt="DeskCal Settings overlay showing Clear or Frosted Glass, opacity slider, and accent colors"
+                    data-title="Glass &amp; Settings"
+                    data-desc="Switch Clear or Frosted Glass, dial surface opacity (5%–95%), choose an accent theme, and lock position.">Glass &amp; Settings</button>
+          </div>
+        </div>
+
+        <div class="showcase-stage">
+          <button class="showcase-frame" id="showcaseTrigger" type="button" aria-label="Expand screenshot full screen">
+            <img id="showcaseImg"
+                 src="screenshots/month-view.jpg"
+                 alt="DeskCal Month View with translucent glass over desktop wallpaper and Today tasks sidebar" />
+            <span class="zoom-hint" aria-hidden="true">Click to expand</span>
+          </button>
+        </div>
+
+        <div class="showcase-caption">
+          <strong id="showcaseTitle">Month View</strong>
+          <span id="showcaseDesc">Full 6-week overview with color-coded events and your Today schedule + Google Tasks side by side.</span>
+        </div>
+
+        <div class="thumb-grid" aria-label="All screenshots">
+          <button class="thumb-btn active" type="button" data-index="0">
+            <img src="screenshots/month-view.jpg" alt="Month View thumbnail" loading="lazy" />
+            <span class="thumb-label">Month View</span>
+          </button>
+          <button class="thumb-btn" type="button" data-index="1">
+            <img src="screenshots/week-view.jpg" alt="Week Timeline thumbnail" loading="lazy" />
+            <span class="thumb-label">Week Timeline</span>
+          </button>
+          <button class="thumb-btn" type="button" data-index="2">
+            <img src="screenshots/agenda-view.jpg" alt="Agenda View thumbnail" loading="lazy" />
+            <span class="thumb-label">Agenda View</span>
+          </button>
+          <button class="thumb-btn" type="button" data-index="3">
+            <img src="screenshots/settings-glass.jpg" alt="Glass and Settings thumbnail" loading="lazy" />
+            <span class="thumb-label">Glass &amp; Settings</span>
+          </button>
+        </div>
+      </section>
+
+      <section id="features" aria-label="Features">
+        <div class="section-head">
+          <h2>Designed to feel like part of Windows</h2>
+          <p>Lightweight, fast, and uncluttered—built to live quietly behind your work without getting in the way.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="4" width="18" height="14" rx="2" />
+                <path d="M8 20h8M12 18v2" />
+              </svg>
+            </div>
+            <h3>Always pinned on your desktop</h3>
+            <p>Stays beneath open windows, stays hidden from Alt+Tab and the taskbar, survives Win + D, and includes an optional position lock and tray icon.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+                <path d="M3 3v5h5" />
+                <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" />
+                <path d="M16 16h5v5" />
+              </svg>
+            </div>
+            <h3>Two-way Google sync</h3>
+            <p>Create, edit, and delete calendar events and add, edit, or check off Google Tasks directly from your desktop. Changes sync automatically every minute.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <path d="M15 3v18M15 12h6" />
+              </svg>
+            </div>
+            <h3>Resizable &amp; scalable glass UI</h3>
+            <p>Choose Clear or Frosted Glass (5%–95% opacity), pick from 5 accent themes, shrink down to a compact corner footprint, and drag the tasks divider with scaled text.</p>
+          </div>
+
+          <div class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="5" y="11" width="14" height="10" rx="2" />
+                <path d="M8 11V7a4 4 0 0 1 8 0v4" />
+              </svg>
+            </div>
+            <h3>Local-first &amp; private</h3>
+            <p>Zero backend servers, zero tracking, zero ads. Events cache locally in SQLite for offline use, and OAuth tokens are encrypted with Windows DPAPI.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="bottom-cta" id="store">
+        <h2>Try DeskCal free on your desktop</h2>
+        <p>Start with a 7-day free trial, then own it forever for a single $2.99 purchase through the Microsoft Store.</p>
+        <a class="btn" href="https://apps.microsoft.com/detail/9NPF56DQ78XB" target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+            <rect x="1" y="1" width="6.5" height="6.5" rx="0.6" />
+            <rect x="8.5" y="1" width="6.5" height="6.5" rx="0.6" />
+            <rect x="1" y="8.5" width="6.5" height="6.5" rx="0.6" />
+            <rect x="8.5" y="8.5" width="6.5" height="6.5" rx="0.6" />
+          </svg>
+          <span>Get DeskCal on Microsoft Store</span>
+        </a>
+      </section>
+
+      <section class="meta-strip" aria-label="System requirements and support">
+        <p><strong>System requirements:</strong> Windows 10 (build 19041+) or Windows 11, 64-bit. Google account optional.</p>
+        <p>Questions or feedback? <a href="mailto:support@deskcal.app">support@deskcal.app</a></p>
       </section>
     </main>
 
@@ -66,5 +202,68 @@
       </span>
     </footer>
   </div>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Full-size screenshot">
+    <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close preview">&times;</button>
+    <img id="lightboxImg" src="" alt="" />
+  </div>
+
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.view-tab'));
+      var thumbs = Array.prototype.slice.call(document.querySelectorAll('.thumb-btn'));
+      var img = document.getElementById('showcaseImg');
+      var title = document.getElementById('showcaseTitle');
+      var desc = document.getElementById('showcaseDesc');
+      var trigger = document.getElementById('showcaseTrigger');
+      var lightbox = document.getElementById('lightbox');
+      var lightboxImg = document.getElementById('lightboxImg');
+      var lightboxClose = document.getElementById('lightboxClose');
+
+      function selectView(index) {
+        var tab = tabs[index];
+        if (!tab) return;
+        tabs.forEach(function (t, i) {
+          var active = i === index;
+          t.classList.toggle('active', active);
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        thumbs.forEach(function (b, i) {
+          b.classList.toggle('active', i === index);
+        });
+        img.src = tab.getAttribute('data-src');
+        img.alt = tab.getAttribute('data-alt');
+        title.textContent = tab.getAttribute('data-title');
+        desc.textContent = tab.getAttribute('data-desc');
+      }
+
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { selectView(i); });
+      });
+      thumbs.forEach(function (b, i) {
+        b.addEventListener('click', function () {
+          selectView(i);
+          trigger.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        });
+      });
+
+      function closeLightbox() {
+        lightbox.classList.remove('open');
+      }
+
+      trigger.addEventListener('click', function () {
+        lightboxImg.src = img.src;
+        lightboxImg.alt = img.alt;
+        lightbox.classList.add('open');
+      });
+      lightboxClose.addEventListener('click', closeLightbox);
+      lightbox.addEventListener('click', function (e) {
+        if (e.target === lightbox) closeLightbox();
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && lightbox.classList.contains('open')) closeLightbox();
+      });
+    })();
+  </script>
 </body>
 </html>
