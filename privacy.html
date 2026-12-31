@@ -7,6 +7,7 @@
   <link rel="icon" type="image/png" href="favicon.png" />
   <title>Privacy Policy — DeskCal</title>
   <link rel="stylesheet" href="styles.css" />
+  <script defer src="/analytics.js"></script>
 </head>
 <body>
   <div class="wrap wrap-narrow">
@@ -48,7 +49,7 @@
 
       <h2>3. Data Sharing, Selling &amp; Advertising</h2>
       <p>
-        DeskCal contains <strong>no</strong> analytics, telemetry, advertising SDKs, or third-party trackers. We never sell, rent, share, or transfer your data to any third party, and we never use Google user data for AI/ML model training.
+        The DeskCal Windows app contains <strong>no</strong> analytics, telemetry, advertising SDKs, or third-party trackers. We never sell, rent, share, or transfer your application data to any third party, and we never use Google user data for AI/ML model training.
       </p>
 
       <h2>4. Google API Services Limited Use Disclosure</h2>
@@ -65,7 +66,11 @@
         <li>To remove all local files completely, delete the <code>%LocalAppData%\DeskCal</code> folder.</li>
       </ul>
 
-      <h2>6. Contact</h2>
+      <h2 id="website">6. Optional website analytics</h2>
+      <p>On deskcal.app we save your analytics choice in this browser until you change it or clear site data. Only if you accept, Google Analytics 4 uses first-party cookies (up to 90 days) to distinguish visits. Google receives your IP address with requests, browser and device details, page views, a limited referral source and Microsoft Store link clicks. We use this to understand how people find the site and which links they use. Clicks do not confirm purchases or installs.</p>
+      <p>We disable Google signals and ad personalization. Website analytics has no access to the app’s Google sign-in tokens, calendars or tasks. Choose Analytics settings in the footer and decline to stop future measurement and clear our analytics cookies. See <a href="https://policies.google.com/technologies/partner-sites">how Google uses data</a>.</p>
+
+      <h2>7. Contact</h2>
       <p>If you have questions about this Privacy Policy, email us at <a style="color:#4c8bf5;" href="mailto:support@deskcal.app">support@deskcal.app</a>.</p>
     </main>
 
@@ -74,6 +79,7 @@
       <span>
         <a href="/">Home</a> &middot;
         <a href="terms.html">Terms of Service</a> &middot;
+        <button hidden type="button" id="analytics-settings">Analytics settings</button>
         <a href="mailto:support@deskcal.app">Support</a>
       </span>
     </footer>
