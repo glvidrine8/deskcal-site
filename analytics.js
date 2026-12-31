@@ -68,7 +68,7 @@
       'youtube.com', 'github.com', 'facebook.com', 'linkedin.com', 'x.com', 't.co'];
     const host = document.referrer ? new URL(document.referrer).hostname : '';
     const source = sources.find(domain => host === domain || host.endsWith('.' + domain));
-    const path = ['/privacy.html', '/terms.html'].includes(location.pathname) ? location.pathname : '/';
+    const path = ['/privacy.html', '/terms.html', '/google-calendar-windows-desktop.html', '/google-tasks-desktop-calendar.html'].includes(location.pathname) ? location.pathname : '/';
     tag('config', id, {
       page_location: location.origin + path,
       page_referrer: source ? 'https://' + source + '/' : '',
