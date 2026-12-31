@@ -53,6 +53,8 @@
     if (active) return;
     active = true;
     window['ga-disable-' + id] = false;
+    // The Google tag can restore query parameters even with page_location set.
+    if (location.search) history.replaceState(history.state, "", location.pathname + location.hash);
     window.dataLayer = [];
     function tag() { window.dataLayer.push(arguments); }
     tag('consent', 'default', {
