@@ -1,0 +1,17 @@
+.guide { line-height: 1.65; }
+.guide h1, .guide h2 { line-height: 1.24; }
+.guide a:not(.btn) { color: #91bdff; }
+.guide figure { margin: 24px 0; }
+.guide img { display: block; width: 100%; border-radius: 9px; }
+.guide figcaption { margin-top: 8px; color: var(--muted); font-size: 14px; }
+.guide li + li { margin-top: 8px; }
+.guide .bottom-cta { margin: 32px 0; padding: 20px; }
+.guide .bottom-cta h2 { margin-top: 0; }
+.guide .btn { background: #235fc0; white-space: normal; }
+.guide .btn:hover { background: #174b9e; }
+@media (max-width: 540px) {
+  .guide { padding: 16px; }
+  .guide h1 { font-size: 25px; }
+  .guide .btn { padding: 10px; }
+  .guide ul { padding-left: 20px; }
+}
